@@ -1,0 +1,217 @@
+:root{
+    --blue:#004b93;
+    --blue2:#0067c5;
+    --darkblue:#003b75;
+    --orange:#ff7900;
+    --orange2:#ff8f1f;
+    --bg:#f5f8fc;
+    --text:#102033;
+    --muted:#65758b;
+    --border:#e4eaf2;
+}
+*{box-sizing:border-box}
+body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Segoe UI',Arial,sans-serif;
+}
+a{text-decoration:none}
+.login-page{
+    min-height:100vh;
+    background:linear-gradient(135deg,var(--blue),var(--blue2),var(--orange));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+.login-card{
+    width:430px;
+    background:#fff;
+    border-radius:22px;
+    padding:38px;
+    box-shadow:0 25px 70px rgba(0,0,0,.25);
+}
+.login-logo{
+    width:72px;height:72px;border-radius:50%;
+    background:linear-gradient(135deg,var(--blue),var(--orange));
+    display:flex;align-items:center;justify-content:center;
+    color:white;font-size:34px;margin:0 auto 12px;
+}
+.login-card h3{text-align:center;color:var(--blue);font-weight:800;margin-bottom:4px}
+.login-card p{text-align:center;color:var(--muted);margin-bottom:25px}
+.login-card label{font-weight:600;color:var(--blue)}
+.login-card .form-control{height:47px;border-radius:10px}
+.login-card .btn{height:48px;border-radius:10px;font-weight:700}
+
+.app{display:flex;min-height:100vh}
+.sidebar{
+    width:280px;
+    background:linear-gradient(180deg,var(--blue),var(--darkblue));
+    color:#fff;
+    position:fixed;
+    top:0;left:0;bottom:0;
+    overflow-y:auto;
+    box-shadow:4px 0 14px rgba(0,0,0,.18);
+}
+.brand{
+    padding:18px 18px 14px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    border-bottom:4px solid var(--orange);
+}
+.logo-circle{
+    width:56px;height:56px;border-radius:50%;
+    background:#fff;
+    color:var(--blue);
+    display:flex;align-items:center;justify-content:center;
+    font-size:28px;
+    border:3px solid rgba(255,255,255,.5);
+}
+.brand h3{font-size:24px;margin:0;font-weight:900;letter-spacing:.5px}
+.brand span{font-size:13px;color:#dbeafe}
+.nav-section{
+    padding:11px 20px 6px;
+    color:var(--orange2);
+    font-size:13px;
+    font-weight:800;
+    text-transform:uppercase;
+}
+.sidebar a{
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:12px 22px;
+    font-weight:600;
+    border-left:4px solid transparent;
+}
+.sidebar a i{font-size:20px;width:24px;text-align:center}
+.sidebar a:hover,.sidebar a.active{
+    background:linear-gradient(90deg,var(--orange),var(--orange2));
+    color:#fff;
+    border-left-color:#fff;
+}
+.main{
+    margin-left:280px;
+    width:calc(100% - 280px);
+    min-height:100vh;
+}
+.topbar{
+    height:76px;
+    background:#fff;
+    border-bottom:5px solid var(--orange);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 28px;
+    box-shadow:0 3px 12px rgba(0,0,0,.06);
+}
+.topbar-left{display:flex;align-items:center;gap:22px}
+.topbar h4{color:var(--blue);font-weight:850;margin:0}
+.topbar .hamb{font-size:24px;color:var(--blue)}
+.user-pill{display:flex;align-items:center;gap:10px;font-weight:700}
+.user-avatar{
+    width:44px;height:44px;border-radius:50%;
+    background:var(--blue);
+    color:white;display:flex;align-items:center;justify-content:center;
+    font-size:21px;
+}
+.content{padding:25px 28px 34px}
+.stat-card,.panel,.quick-card{
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+    border:1px solid var(--border);
+}
+.stat-card{
+    padding:20px;
+    min-height:158px;
+}
+.stat-icon{
+    width:68px;height:68px;border-radius:11px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:34px;color:#fff;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+}
+.bg-blue{background:linear-gradient(135deg,var(--blue),var(--blue2))}
+.bg-orange{background:linear-gradient(135deg,var(--orange),var(--orange2))}
+.stat-card h6{color:var(--blue);font-size:13px;font-weight:850;text-transform:uppercase;margin:0}
+.stat-card h2{font-size:30px;font-weight:900;margin:7px 0 0;color:var(--text)}
+.stat-link{
+    border-top:1px solid var(--border);
+    margin-top:18px;
+    padding-top:12px;
+    color:var(--blue2);
+    display:flex;justify-content:space-between;
+    font-weight:700;
+}
+.stat-card:nth-child(even) .stat-link{color:var(--orange)}
+.panel{padding:18px}
+.panel-title{color:var(--blue);font-weight:900;font-size:16px;text-transform:uppercase;margin-bottom:15px}
+.activity-item{
+    display:flex;gap:12px;align-items:flex-start;
+    border-bottom:1px solid var(--border);
+    padding:11px 0;
+}
+.activity-item i{font-size:20px}
+.activity-item p{margin:0;font-weight:700;font-size:14px}
+.activity-item small{color:var(--muted)}
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quick-card{
+    color:white;
+    padding:18px 12px;
+    text-align:center;
+    font-weight:800;
+    border:0;
+}
+.quick-card i{display:block;font-size:32px;margin-bottom:8px}
+.table thead th{
+    background:linear-gradient(180deg,var(--blue2),var(--blue))!important;
+    color:white!important;
+    font-size:13px;
+}
+.table td{vertical-align:middle;font-size:14px}
+.badge{font-size:12px;padding:7px 10px}
+.btn-dark,.btn-primary{
+    background:var(--blue)!important;
+    border-color:var(--blue)!important;
+}
+.btn-warning,.btn-orange{
+    background:var(--orange)!important;
+    border-color:var(--orange)!important;
+    color:white!important;
+}
+.btn-dark:hover,.btn-primary:hover{background:var(--darkblue)!important}
+.btn-warning:hover,.btn-orange:hover{background:#e66d00!important}
+.form-control,.form-select{
+    border-radius:9px;
+    min-height:43px;
+}
+.form-control:focus,.form-select:focus{
+    border-color:var(--blue2);
+    box-shadow:0 0 0 .15rem rgba(0,103,197,.18);
+}
+.footer{
+    background:var(--blue);
+    color:#fff;
+    border-top:5px solid var(--orange);
+    padding:18px 28px;
+    display:flex;
+    justify-content:space-between;
+}
+.print-box{max-width:900px;margin:auto;background:#fff;padding:45px;border-radius:12px}
+@media(max-width:900px){
+    .sidebar{position:relative;width:100%;height:auto}
+    .main{margin-left:0;width:100%}
+    .app{display:block}
+    .topbar{height:auto;padding:18px;display:block}
+}
+@media print{
+    .sidebar,.topbar,.footer,.no-print,.btn{display:none!important}
+    .main{margin:0;width:100%}
+    body{background:white}
+    .content{padding:0}
+    .panel{box-shadow:none;border:0}
+}
